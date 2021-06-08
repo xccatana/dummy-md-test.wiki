@@ -1,7 +1,7 @@
 ## Dummy testing for markdown
 -----------------------------
 
-[link text itself]: http://www.reddit.com
+[link text itself] http://www.reddit.com
 
 #### Cell Markdown
 
