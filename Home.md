@@ -1,7 +1,7 @@
 ## Dummy testing for markdown
 -----------------------------
 
-[link text itself] http://www.reddit.com
+[I'm an inline-style link](https://github.com/jeffreytse/jekyll-spaceship/blob/master/README.md)
 
 #### Cell Markdown
 
