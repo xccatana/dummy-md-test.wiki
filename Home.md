@@ -1,6 +1,7 @@
 ## Dummy testing for markdown
+-----------------------------
 
-[Source]: https://raw.githubusercontent.com/jeffreytse/jekyll-spaceship/master/README.md
+[ Source ]: https://raw.githubusercontent.com/jeffreytse/jekyll-spaceship/master/README.md
 
 #### Cell Markdown
 
