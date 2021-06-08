@@ -1,7 +1,7 @@
 ## Dummy testing for markdown
 -----------------------------
 
-[ Source ]: https://raw.githubusercontent.com/jeffreytse/jekyll-spaceship/master/README.md
+[link text itself]: http://www.reddit.com
 
 #### Cell Markdown
 
